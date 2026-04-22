@@ -1,0 +1,282 @@
+/* ===================== CORES POR TIPO ===================== */
+.type.normal {
+  background: #a8a77a;
+}
+.type.fire {
+  background: #ee8130;
+}
+.type.water {
+  background: #6390f0;
+}
+.type.electric {
+  background: #f7d02c;
+  color: #3a3200;
+}
+.type.grass {
+  background: #7ac74c;
+}
+.type.ice {
+  background: #96d9d6;
+  color: #003842;
+}
+.type.fighting {
+  background: #c22e28;
+}
+.type.poison {
+  background: #a33ea1;
+}
+.type.ground {
+  background: #e2bf65;
+  color: #4e3d00;
+}
+.type.flying {
+  background: #a98ff3;
+}
+.type.psychic {
+  background: #f95587;
+}
+.type.bug {
+  background: #a6b91a;
+}
+.type.rock {
+  background: #b6a136;
+  color: #2a2300;
+}
+.type.ghost {
+  background: #735797;
+}
+.type.dragon {
+  background: #6f35fc;
+}
+.type.dark {
+  background: #705746;
+}
+.type.steel {
+  background: #b7b7ce;
+  color: #1d1d2c;
+}
+.type.fairy {
+  background: #d685ad;
+}
+
+/* ===================== CARD BASE ===================== */
+.card {
+  position: relative;
+  padding: 1.5rem;
+  border-radius: 20px;
+  text-align: center;
+  overflow: hidden;
+  color: white;
+  transition: 0.3s ease;
+  min-height: 200px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* ===================== GRADIENTE POR TIPOS (GRADIENTE INIIAL) ===================== */
+.card.normal {
+  background: linear-gradient(135deg, #a8a77a, #d7d6b8);
+}
+.card.fire {
+  background: linear-gradient(135deg, #ee8130, #f5b041);
+}
+.card.water {
+  background: linear-gradient(135deg, #6390f0, #a9c3ff);
+}
+.card.electric {
+  background: linear-gradient(135deg, #f7d02c, #ffe97a);
+  color: #3a3200;
+}
+.card.grass {
+  background: linear-gradient(135deg, #7ac74c, #b6e388);
+}
+.card.ice {
+  background: linear-gradient(135deg, #96d9d6, #d4f5f4);
+  color: #003842;
+}
+.card.fighting {
+  background: linear-gradient(135deg, #c22e28, #e06666);
+}
+.card.poison {
+  background: linear-gradient(135deg, #a33ea1, #d18bd0);
+}
+.card.ground {
+  background: linear-gradient(135deg, #e2bf65, #f4e2a3);
+  color: #4e3d00;
+}
+.card.flying {
+  background: linear-gradient(135deg, #a98ff3, #d4c8ff);
+}
+.card.psychic {
+  background: linear-gradient(135deg, #f95587, #ff9bb2);
+}
+.card.bug {
+  background: linear-gradient(135deg, #a6b91a, #d4e157);
+}
+.card.rock {
+  background: linear-gradient(135deg, #b6a136, #e0d38a);
+  color: #2a2300;
+}
+.card.ghost {
+  background: linear-gradient(135deg, #735797, #b39ddb);
+}
+.card.dragon {
+  background: linear-gradient(135deg, #6f35fc, #b39cff);
+}
+.card.dark {
+  background: linear-gradient(135deg, #705746, #a1887f);
+}
+.card.steel {
+  background: linear-gradient(135deg, #b7b7ce, #e0e0f0);
+  color: #1d1d2c;
+}
+.card.fairy {
+  background: linear-gradient(135deg, #d685ad, #f8c8dc);
+}
+
+/* ===================== HOVER ===================== */
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* ===================== ID ===================== */
+.pokemon-id {
+  font-size: 0.8rem;
+  opacity: 0.8;
+  font-weight: 500;
+}
+
+/* ===================== IMAGEM (COM MAIS DESTAQUE) ===================== */
+.pokemon-img {
+  width: 130px;
+  height: 130px;
+  margin: 0 auto;
+  z-index: 1;
+  transition: 0.3s;
+}
+
+.card:hover .pokemon-img {
+  transform: scale(1.1);
+}
+
+/* ===================== NOME ===================== */
+.pokemon-name {
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+/* ===================== TIPOS ===================== */
+.types {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.type {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+/* ===================== EFEITO DECORATIVO ===================== */
+.card::after {
+  content: "";
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  bottom: -30px;
+  right: -30px;
+  z-index: -1;
+}
+
+/* ===================== BRILHO COLORIDO POR TIPO ===================== */
+.card {
+  overflow: visible; /* permite o brilho "escapar" */
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: -4px; /* melhora o glow "saindo pra fora" */
+  border-radius: inherit;
+  z-index: -2; /* brilho fica atrás de tudo */
+
+  animation: glowPulse 3s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* ===================== CORES DO BRILHO ===================== */
+.card.fire::before {
+  box-shadow: 0 0 25px #ee8130;
+}
+.card.water::before {
+  box-shadow: 0 0 25px #6390f0;
+}
+.card.grass::before {
+  box-shadow: 0 0 25px #7ac74c;
+}
+.card.electric::before {
+  box-shadow: 0 0 25px #f7d02c;
+}
+.card.ice::before {
+  box-shadow: 0 0 25px #96d9d6;
+}
+.card.fighting::before {
+  box-shadow: 0 0 25px #c22e28;
+}
+.card.poison::before {
+  box-shadow: 0 0 25px #a33ea1;
+}
+.card.ground::before {
+  box-shadow: 0 0 25px #e2bf65;
+}
+.card.flying::before {
+  box-shadow: 0 0 25px #a98ff3;
+}
+.card.psychic::before {
+  box-shadow: 0 0 25px #f95587;
+}
+.card.bug::before {
+  box-shadow: 0 0 25px #a6b91a;
+}
+.card.rock::before {
+  box-shadow: 0 0 25px #b6a136;
+}
+.card.ghost::before {
+  box-shadow: 0 0 25px #735797;
+}
+.card.dragon::before {
+  box-shadow: 0 0 25px #6f35fc;
+}
+.card.dark::before {
+  box-shadow: 0 0 25px #705746;
+}
+.card.steel::before {
+  box-shadow: 0 0 25px #b7b7ce;
+}
+.card.fairy::before {
+  box-shadow: 0 0 25px #d685ad;
+}
+.card.normal::before {
+  box-shadow: 0 0 25px #a8a77a;
+}
+
+/* ===================== ANIMAÇÃO ===================== */
+@keyframes glowPulse {
+  0% {
+    filter: brightness(1);
+  }
+  50% {
+    filter: brightness(1.5);
+  }
+  100% {
+    filter: brightness(1);
+  }
+}

@@ -1,0 +1,98 @@
+/* =============== FONTES GLOBAIS =============== */
+:root {
+  --font-body: "Inter", sans-serif;
+  --font-title: "Poppins", sans-serif;
+
+  --text-color: #2c2c2c;
+  --card-title-color: #1a1a1a;
+}
+
+/* =============== RESET E BASE =============== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  font-family: var(--font-body);
+  background-color: #f5f7fa;
+  color: var(--text-color);
+  line-height: 1.5;
+}
+
+/* ====== HEADER ====== */
+header.header {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  margin-bottom: 1rem;
+}
+
+header h1 {
+  font-family: var(--font-title);
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: #ff1c1c;
+  letter-spacing: -1px;
+}
+
+/* ====== TITULOS ====== */
+h2,
+h3,
+h4 {
+  font-family: var(--font-title);
+}
+
+/* ====== TEXTOS ====== */
+p,
+span,
+button,
+a {
+  font-family: var(--font-body);
+}
+
+/* =============== BOTÕES =============== */
+button {
+  font-family: var(--font-body);
+  padding: 0.55rem 1rem;
+  border-radius: 8px;
+  border: none;
+  background: #e8e8e8;
+  cursor: pointer;
+  transition: 0.2s;
+  font-weight: 500;
+}
+
+button:hover {
+  background: #d4d4d4;
+}
+
+/* ====== BOTÃO ATIVO NA PAGINAÇÃO ====== */
+button.active {
+  background: #ffcc01;
+  color: #1f1f1f;
+  font-weight: 600;
+}
+
+/* =============== LISTA / GRID PRINCIPAL =============== */
+.grid {
+  padding: 1rem;
+  display: grid;
+  gap: 1.4rem;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 1rem;
+  flex-wrap: wrap;
+}
+
+.pagination button {
+  font-size: 0.95rem;
+  border-radius: 6px;
+}

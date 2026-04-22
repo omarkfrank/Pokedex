@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Pokedex</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="src/styles/variables.css" />
+    <link rel="stylesheet" href="src/styles/globals.css" />
+    <link rel="stylesheet" href="src/styles/layout.css" />
+
+    <link rel="stylesheet" href="src/components/Card/card.css" />
+    <link rel="stylesheet" href="src/components/Error/error.css" />
+    <link rel="stylesheet" href="src/components/Skeleton/skeleton.css" />
+</head>
+
+<body>
+    <header class="header">
+        <h1>Pokedéx do Mark</h1>
+    </header>
+
+    <div class="search-container">
+        <input type="text" id="searchInput" placeholder="Buscar Pokémon..." />
+        <span class="search-icon">🔍</span>
+    </div>
+
+    <main id="pokedex" class="grid"></main>
+
+    <nav id="pagination" class="pagination"></nav>
+
+    <script type="module" src="src/main.js"></script>
+</body>
+
+</html>

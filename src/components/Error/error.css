@@ -1,0 +1,7 @@
+.error {
+  background: #ffb3b3;
+  border-left: 4px solid red;
+  padding: 15px;
+  margin: 20px;
+  border-radius: 6px;
+}
